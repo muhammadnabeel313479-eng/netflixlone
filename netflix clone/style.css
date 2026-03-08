@@ -1,0 +1,552 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+/* root values */
+:root{
+    --primary-color: rgb(213, 32, 32);
+}
+@font-face {
+    font-family: 'Netflix Sans';
+    src: url(/font.ttf);
+}
+.space{
+    width: 70%;
+    margin: 0 auto;
+    text-align: center;
+}
+.center{
+    width: 50%;
+    margin: 0 auto;
+}
+.primaryh1{
+    font-size: 45px;
+    font-family: 'Netflix Sans';
+    color: white;
+    
+}
+.primaryh3{
+     color: white;
+    font-weight: 800;
+    font-size: 25px;
+    padding: 10px;
+    
+}
+.landingh3{
+    
+     color: white;
+    font-weight: 800;
+    font-size: 25px;
+    padding: 10px;
+    text-align: center;
+
+}
+
+
+.primaryh4{
+     font-size: 20px;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+
+.primary-btn{
+    padding: 10px;
+    color: white;
+    font-weight: 500;
+    font-size: 15px;
+    font-family: 'Netflix Sans';
+    background-color: var(--primary-color);
+    border: none;
+    width: 100px;
+
+}
+
+/* navbar */
+nav{
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.7)),url(landing\ wallpaper.jpg);
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 10vh;
+    width: 90%;
+    margin: 0 auto;
+
+}
+.navlogo img{
+    width: 100px;
+    height: 70px;
+}
+
+/* landing page */
+.landing-pg{
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+}
+.landing-fm{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.landing-fm input{
+    width: 220px;
+    padding: 15px;
+    background-color: transparent;
+    border: 1px solid gray;
+    
+}
+.landing-fm button{
+    width: 150px;
+    padding: 15px;
+}
+/* trending section */
+.trending-section{
+    height: 50vh;
+    width: 100%;
+    background-color: black;
+}
+.trending-cards-sec{
+  display: flex;
+  flex-direction: column;
+}
+.trending-heading{
+    color: white;
+    padding:0px;
+    width: 75%;
+    padding: 10px 0px;
+    margin: 0 auto;
+}
+.trending-cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1%;
+    
+}
+.trending-cards .t-card{
+    width: 14%;
+    position: relative;
+}
+.t-card img{
+    width: 100%;
+}
+.trending-number{
+    font-size: 70px;
+    position: absolute;
+    top: 75%;
+    left: -10%;
+    color: white;
+}
+
+/* reason section */
+#reason-section{
+    height: 60vh;
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+.reason{
+    width: 80%;
+    margin: 0 auto;
+    height: 45vh;
+}
+.reason>h2{
+    padding: 0px 0px 20px 30px;
+    
+}
+.reason-card{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+.reason-card>.rcard{
+    height: 230px;
+    width: 20%;
+    background: linear-gradient(180deg, #192144, #1D172E);
+    padding: 10px;
+    border-radius: 15px;
+
+}
+
+.rcard>p{
+    font-size: 15px;
+    color: grey;
+    padding: 10px;
+}
+
+/* frequently */
+.frequently{
+    height: 95vh;
+    background-color: black;
+}
+.fre-section{
+    width: 80%;
+    margin: 0 auto;
+}
+.fre-section>h3{
+    padding: 22px;
+}
+.frequentlycards{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.frequentlycards>.fcard{
+    height: 10vh;
+    width: 100%;
+    background-color:rgb(58, 58, 58);
+    position: relative;
+
+}
+.fcard>img{
+    height: 25px;
+    position: absolute;
+    right: 15px;
+    bottom: 18px; 
+}
+.fcard:hover{
+    background-color: grey;
+    transition: 0.5s ease-in-out;
+}
+
+/* email section */
+.email-section{
+    height: 30vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+}
+.email{
+    height: 30vh;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.email-input{
+     width: 300px;
+    padding: 11px;
+    background-color: transparent;
+    border: 1px solid gray;
+}
+
+/* footer section */
+.footer-section{
+    height: 55vh;
+    width: 100%;
+    background-color: black;
+}
+.footer{
+    width: 80%;
+    margin: 0 auto;
+
+}
+.footer-p>a{
+    color: gray;
+}
+.footer-card{
+    display: flex;
+    justify-content: space-between;
+}
+.footer-card>.ft-card{
+    width: 10%;
+    height: 150px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 10px;
+}
+.ft-card>a{
+    color: gray;
+}
+select{
+    padding: 5px;
+    width: 100px;
+    background-color: transparent;
+    color: gray;
+    border: 2px solid white;
+}
+.footer>p{
+    color: gray;
+    padding: 15px 0px;
+    font-size: 15px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* media queries */
+
+/* Small laptop */
+@media (max-width: 992px) {
+    /* trending section */
+.trending-section{
+    height: 35vh;
+}
+.trending-number{
+    font-size: 45px;
+    position: absolute;
+    top: 75%;
+    left: -10%;
+    color: white;
+}
+
+
+
+/* reason section */
+#reason-section{
+    height: 55vh;
+}
+.reason{
+    width: 80%;
+    margin: 0 auto;
+}
+
+.reason-card{
+    gap: 15px;
+
+}
+.reason>h2{
+    font-size: 18px;
+    text-align: center;
+}
+.reason-card>.rcard{
+ height: 230px;
+    width: 20%;
+    background: linear-gradient(180deg, #192144, #1D172E);
+    padding: 10px;
+    border-radius: 15px;
+
+
+
+}
+.rcard>h3{
+    color: white;
+    font-weight: 800;
+    font-size: 18px;
+    text-align: center;
+}
+.rcard>p{
+    font-size: 15px;
+    color: grey;
+    padding: 15px;
+    text-align: center;
+}
+
+
+}
+
+ /* Tablet */
+@media (max-width: 768px) {
+    /* trending section */
+.trending-section{
+    height: 30vh;
+}
+.trending-number{
+    font-size: 35px;
+    position: absolute;
+    top: 75%;
+    left: -10%;
+    color: white;
+}
+.trending-heading{
+    font-size: 15px;
+    padding:8px ;
+}
+
+/* frequently */
+.frequentlycards>.fcard{
+    height: 10vh;
+    width: 100%;
+    background-color:rgb(58, 58, 58);
+    position: relative;
+
+}
+.fcard>h3{
+    font-size: 17px;
+}
+.fcard>img{
+    height: 20px;
+    position: absolute;
+    right: 15px;
+    bottom: 18px; 
+}
+.fcard:hover{
+    background-color: grey;
+    transition: 0.5s ease-in-out;
+}
+
+/* reason section */
+#reason-section{
+    height: 90vh;
+}
+
+
+
+
+.reason-card>.rcard{
+ height: 210px;
+    width: 20%;
+    background: linear-gradient(180deg, #192144, #1D172E);
+    padding: 10px;
+    border-radius: 15px;
+
+
+
+}
+.rcard>h3{
+    color: white;
+    font-weight: 800;
+    font-size: 14px;
+    text-align: center;
+}
+.rcard>p{
+    font-size: 13px;
+    color: grey;
+    padding: 15px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+ }
+
+ /* Mobile (large phones) */
+@media (max-width: 576px) {
+      /* trending section */
+.trending-section{
+    height: 25vh;
+}
+.trending-heading{
+    font-size: 10px;
+    padding:8px ;
+}
+
+
+/* reason section */
+#reason-section{
+    height: 160vh;
+}
+.reason{
+    width: 80%;
+    margin: 0 auto;
+}
+
+.reason-card>.rcard{
+    height: 200px;
+    width: 100%;
+
+
+}
+.rcard>h3{
+    color: white;
+    font-weight: 800;
+    font-size: 17px;
+}
+.rcard>p{
+    font-size: 15px;
+    color: grey;
+    padding: 10px;
+}
+/* email section */
+.email-section{
+    height: 30vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+}
+.email{
+    height: 30vh;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.email-input{
+     width: 350px;
+    padding: 11px;
+    background-color: transparent;
+    border: 1px solid gray;
+    margin-bottom: 10px;
+}
+
+ 
+ }
+
+@media (max-width: 480px) { 
+    /* landing page */
+.landing-pg{
+    height: 90vh;  
+}
+.landing-fm{
+    flex-direction: column;
+}
+.landing-fm input{
+    width: 70%;
+}
+.landing-fm button{
+    width: 50%;
+    padding: 15px;
+}
+ /* trending section */
+.trending-section{
+    height: 20vh;
+}
+.trending-number{
+    font-size: 25px;
+    position: absolute;
+    top: 75%;
+    left: -10%;
+    color: white;
+}
+
+}
+
+
